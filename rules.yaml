@@ -1,0 +1,28 @@
+voc_csi:
+  low_previous_csi_threshold: 7
+  low_previous_nps_threshold: 8
+  low_previous_psf_threshold: 6
+  high_delay_hours: 2
+  retention_gap_months: 9
+
+tat_gap:
+  amber_delay_hours: 2
+  red_delay_hours: 2
+  chronic_delay_rate: 0.20
+
+bill_vs_demand:
+  minor_leakage_amount: 200
+  medium_leakage_amount: 800
+  major_leakage_amount: 800
+  chronic_leakage_rate: 0.10
+
+parts_stock:
+  dead_stock_months: 6
+  slow_moving_max_avg_issue_per_month: 2
+  fast_moving_min_avg_issue_per_month: 5
+  under_ordered_consecutive_months: 2
+
+accidental_productivity:
+  severe_cycle_delay_pct: 0.20
+  low_bay_active_ratio: 0.50
+  low_bay_productivity: 10
